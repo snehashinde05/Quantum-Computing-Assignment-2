@@ -1,0 +1,123 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ───────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ── Jupyter runtime & temp files ──────────────────────────
+.jupyter/
+jupyter_notebook_config.py
+nbconvert_templates/
+*.nbconvert.ipynb
+
+# ── Distribution / packaging ──────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+pip-wheel-metadata/
+
+# ── Installer logs ────────────────────────────────────────
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Testing ───────────────────────────────────────────────
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Type checkers ─────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Qiskit / IBM Quantum ───────────────────────────────────
+# IBM Quantum account credentials — never commit these
+qiskit_ibm.json
+ibm_quantum_credentials.json
+.ibm_quantum_account
+*.token
+credentials.json
+
+# Qiskit cached transpiled circuits
+qiskit_cache/
+*.qpy
+
+# Aer simulation artefacts
+aer_simulator_cache/
+
+# ── Matplotlib / plot output ──────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+figures/
+plots/
+output_figures/
+
+# ── NumPy / data artefacts ────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# ── Logs and temp files ───────────────────────────────────
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── IDE / editor ──────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.spyderproject.cfg
+.spyproject/
+.ropeproject/
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ── Assignment submission artefacts ───────────────────────
+# Uncomment if you do not want to track rendered HTML exports
+# *.html
